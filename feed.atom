@@ -1,17 +1,193 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-17T01:14:56.017Z</id>
+    <id>urn:2026-12-17T07:58:06.822Z</id>
     <title>Pitlovo RSS</title>
-    <updated>2026-12-17T01:14:56.017Z</updated>
+    <updated>2026-12-17T07:58:06.822Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Navržen prvek gpu_type pro obecnou identifikaci použitého GPU]]></title>
+        <id>www.root.cz-actuality-54850</id>
+        <link href="https://www.root.cz/zpravicky/navrzen-prvek-gpu-type-pro-obecnou-identifikaci-pouziteho-gpu/?utm_source=rss&amp;utm_medium=text&amp;utm_campaign=rss"/>
+        <updated>2026-12-17T07:38:07.000Z</updated>
+        <summary type="html"><![CDATA[Evolucí nedávno navrženého mechanismu pro indikování, zdali se místo „velkého“ GPU používá úspornější integrované (iGPU) jsou nové patche pro DRM subsystém zavádějící obecnou podporu tohoto mechanismu se sysfs parametrem gpu_type.]]></summary>
+        <author>
+            <name>redakce@root.cz (Root.cz: David Ježek)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Zranitelnost Dirty Wrap umožňuje povýšit běžného uživatele na roota]]></title>
+        <id>www.root.cz-actuality-54847</id>
+        <link href="https://www.root.cz/zpravicky/zranitelnost-dirty-wrap-umoznuje-povysit-bezneho-uzivatele-na-roota/?utm_source=rss&amp;utm_medium=text&amp;utm_campaign=rss"/>
+        <updated>2026-12-17T07:11:00.000Z</updated>
+        <summary type="html"><![CDATA[Nově popsaná chyba v linuxovém jádře nazvaná Dirty Wrap může místnímu uživateli bez zvláštních oprávnění umožnit získat práva roota. Chyba je dostala označení CVE-2026-145930 a nachází se v části jádra kTLS, která zajišťuje zpracování TLS. Podle zveřejněných informací pochází z kódu z prosince 2018.]]></summary>
+        <author>
+            <name>redakce@root.cz (Root.cz: Petr Krčmář)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Your Switch 'Year In Review' For 2026 Will Arrive Next Month]]></title>
+        <id>https://www.nintendolife.com/#article-210719</id>
+        <link href="https://www.nintendolife.com/news/2026/12/your-switch-year-in-review-for-2026-will-arrive-next-month"/>
+        <updated>2026-12-17T05:45:00.000Z</updated>
+        <summary type="html"><![CDATA["Ready to relive your gaming year?".
+
+If you're eager to see the amount of time you've played your Switch 1 & 2 this year, Nintendo has now shared an update.
+Read the full article on nintendolife.com]]></summary>
+        <author>
+            <name>Nintendo Life | Latest Updates</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[USN-9878-1: GStreamer vulnerability]]></title>
+        <id>https://ubuntu.com/security/notices/USN-9878-1</id>
+        <link href="https://ubuntu.com/security/notices/USN-9878-1"/>
+        <updated>2026-12-17T02:34:09.000Z</updated>
+        <summary type="html"><![CDATA[It was discovered that GStreamer did not limit recursion when parsing
+deeply nested media capability strings. A remote attacker could
+possibly use this issue to cause an application to crash if it
+processed specially crafted network data, resulting in a denial of
+service.]]></summary>
+        <author>
+            <name>Ubuntu security notices</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Russo Brothers Are Definitely Not Mad About Avengers: Doomsday Reviews]]></title>
+        <id>https://kotaku.com/?p=2001010057</id>
+        <link href="https://kotaku.com/avengers-doomsday-russo-joe-anthony-brothers-reviews-reaction-response-2001010057"/>
+        <updated>2026-12-17T02:28:21.000Z</updated>
+        <summary type="html"><![CDATA['Avengers: Doomsday is not a safe movie']]></summary>
+        <author>
+            <name>Kenneth Shepard</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[“Legend of the Silver Ocean” All 132 Cards Revealed from “Pocket!”]]></title>
         <id>157206</id>
         <link href="https://www.pokebeach.com/forums/threads/%E2%80%9Clegend-of-the-silver-ocean%E2%80%9D-all-132-cards-revealed-from-%E2%80%9Cpocket-%E2%80%9D.157206/"/>
-        <updated>2026-12-17T01:12:47.000Z</updated>
+        <updated>2026-12-17T02:05:14.000Z</updated>
         <author>
             <name>Water Pokémon Master</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Castlevania: Belmont's Curse Update (Version 1.1.5) Out Now For Switch]]></title>
+        <id>https://www.nintendolife.com/#article-210411</id>
+        <link href="https://www.nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-version-1-1-5-out-now-for-switch"/>
+        <updated>2026-12-17T02:05:00.000Z</updated>
+        <summary type="html"><![CDATA[Here's what's included.
+
+Konami has announced a new update for Castlevania: Belmont's Curse on the Switch and other platforms. It will be available soon for Switch users.
+Read the full article on nintendolife.com]]></summary>
+        <author>
+            <name>Nintendo Life | Latest Updates</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Best card in standard]]></title>
+        <id>157189</id>
+        <link href="https://www.pokebeach.com/forums/threads/best-card-in-standard.157189/"/>
+        <updated>2026-12-17T02:00:10.000Z</updated>
+        <author>
+            <name>Chilelord</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Linux 7.5 To See Many Exciting Features: AMD RDNA5, Intel GPU D Series Default, AI Agent Skills]]></title>
+        <id>https://www.phoronix.com/news/Linux-7.5-Feature-Preview</id>
+        <link href="https://www.phoronix.com/news/Linux-7.5-Feature-Preview"/>
+        <updated>2026-12-17T01:58:21.000Z</updated>
+        <summary type="html"><![CDATA[While Linux 7.4 has many exciting features/changes and should be released as stable this coming weekend if no last minute concerns, Linux 7.5 is set to be even more exciting in typical kernel development fashion. Here is a preview of some material that is expected to be submitted for the Linux 7.5 merge window...]]></summary>
+        <author>
+            <name>Michael Larabel</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[USN-9877-1: kdcproxy vulnerabilities]]></title>
+        <id>https://ubuntu.com/security/notices/USN-9877-1</id>
+        <link href="https://ubuntu.com/security/notices/USN-9877-1"/>
+        <updated>2026-12-17T01:46:48.000Z</updated>
+        <summary type="html"><![CDATA[It was discovered that kdcproxy looked up DNS SRV records to find the KDC
+servers of any requested realm, including realms that were not declared
+in its configuration. A remote attacker could possibly use this issue to
+perform server-side request forgery attacks. (CVE-2025-59088)
+
+It was discovered that kdcproxy did not limit the size of TCP responses
+from KDC servers. If kdcproxy connected to a malicious KDC server, a
+remote attacker could possibly use this issue to cause kdcproxy to use
+excessive resources, leading to a denial of service. (CVE-2025-59089)
+
+The fix for the server-side request forgery issue changes the default
+behaviour of kdcproxy. DNS SRV discovery of KDC servers now only runs for
+realms declared in kdcproxy.conf, in an exact or a wildcard realm
+section, or in krb5.conf when the mit configuration module is enabled.
+The mit module also no longer honours the dns_lookup_kdc and dns_fallback
+settings of krb5.conf. Setting "dns_realm_discovery = true" in the
+[global] section of kdcproxy.conf allows DNS discovery for any realm
+again, but this is not recommended.]]></summary>
+        <author>
+            <name>Ubuntu security notices</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[USN-9876-1: Keystone Middleware vulnerabilities]]></title>
+        <id>https://ubuntu.com/security/notices/USN-9876-1</id>
+        <link href="https://ubuntu.com/security/notices/USN-9876-1"/>
+        <updated>2026-12-17T01:37:33.000Z</updated>
+        <summary type="html"><![CDATA[Nassim Abbaoui discovered that Keystone Middleware did not check that a
+service token supplied in the X-Service-Token header was valid before
+skipping application credential access rules and token bind checks. An
+attacker with an access-restricted application credential could possibly
+use this issue to bypass those restrictions and escalate privileges. In
+Ubuntu 18.04 LTS, this issue applied only to deployments that enforced
+token binding. (CVE-2026-115642)
+
+Rock Xu and Andriy Kurilin discovered that Keystone Middleware converted
+application credential access rule paths into regular expressions without
+limiting their complexity. An authenticated user could possibly use this
+issue to cause services that use Keystone Middleware to consume excessive
+resources, leading to a denial of service. This issue only affected
+Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, Ubuntu 26.04 LTS,
+and Ubuntu 26.10. (CVE-2026-131922)]]></summary>
+        <author>
+            <name>Ubuntu security notices</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pikmin 4 Has Been Updated To Version 2.0.1, Here Are The Full Patch Notes]]></title>
+        <id>https://www.nintendolife.com/#article-210717</id>
+        <link href="https://www.nintendolife.com/news/2026/12/pikmin-4-has-been-updated-to-version-2-0-1-here-are-the-full-patch-notes"/>
+        <updated>2026-12-17T01:15:00.000Z</updated>
+        <summary type="html"><![CDATA[Includes some handy fixes.
+Following the release of the Switch 2 Edition of Pikmin 4 last month, Nintendo has now released a new game update for the title.
+This bumps it up to Version 2.0.1. While it's not a big update, it does include a handful of fixes. This includes resolving one issue on Switch 2 when travelling to areas on the surface. The Switch version of the game has also received some small updates.
+Read the full article on nintendolife.com]]></summary>
+        <author>
+            <name>Nintendo Life | Latest Updates</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[USN-9875-1: GNU Chess vulnerabilities]]></title>
+        <id>https://ubuntu.com/security/notices/USN-9875-1</id>
+        <link href="https://ubuntu.com/security/notices/USN-9875-1"/>
+        <updated>2026-12-17T01:02:16.000Z</updated>
+        <summary type="html"><![CDATA[It was discovered that GNU Chess did not properly check the length of
+moves it received as input. An attacker could possibly use this issue to
+cause GNU Chess to crash, resulting in a denial of service, or possibly
+execute arbitrary code. The default compiler options for affected
+releases should reduce the vulnerability to a denial of service. This
+issue only affected Ubuntu 16.04 LTS. (CVE-2015-8972)
+
+It was discovered that GNU Chess did not properly check the length of
+positions in Extended Position Description (EPD) files. If a user were
+tricked into loading a specially crafted EPD file, an attacker could
+possibly use this issue to cause GNU Chess to crash, resulting in a
+denial of service, or possibly execute arbitrary code. The default
+compiler options for affected releases should reduce the vulnerability to
+a denial of service. (CVE-2019-15767)]]></summary>
+        <author>
+            <name>Ubuntu security notices</name>
         </author>
     </entry>
     <entry>
@@ -24,9 +200,9 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Mega Man: Dual Override Will See The Return Of Eight Robot Masters]]></title>
+        <title type="html"><![CDATA[Mega Man: Dual Override Sees The Return Of Eight Robot Masters]]></title>
         <id>https://www.nintendolife.com/#article-210716</id>
-        <link href="https://www.nintendolife.com/news/2026/12/mega-man-dual-override-will-see-the-return-of-eight-robot-masters"/>
+        <link href="https://www.nintendolife.com/news/2026/12/mega-man-dual-override-sees-the-return-of-eight-robot-masters"/>
         <updated>2026-12-17T00:55:00.000Z</updated>
         <summary type="html"><![CDATA[Can you predict the remaining six?
 
@@ -44,6 +220,31 @@ Read the full article on nintendolife.com]]></summary>
         <summary type="html"><![CDATA[Rui Ueyama, the lead developer of the high speed Mold linker and before that known for his work on LLVM's LLD, along with University of Tokyo researcher Takahiro Shinagawa have been exploring faster program loading on Linux. The results of this work are mighty impressive with 2.7x to 11x faster program loading on Linux...]]></summary>
         <author>
             <name>Michael Larabel</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[USN-9874-1: Murano Client vulnerability]]></title>
+        <id>https://ubuntu.com/security/notices/USN-9874-1</id>
+        <link href="https://ubuntu.com/security/notices/USN-9874-1"/>
+        <updated>2026-12-17T00:31:40.000Z</updated>
+        <summary type="html"><![CDATA[Kirill Zaitsev discovered that Murano Client used an unsafe YAML loader
+when parsing application packages and UI definitions. An attacker could
+possibly use this issue to execute arbitrary code.]]></summary>
+        <author>
+            <name>Ubuntu security notices</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[USN-9873-1: pylxd vulnerability]]></title>
+        <id>https://ubuntu.com/security/notices/USN-9873-1</id>
+        <link href="https://ubuntu.com/security/notices/USN-9873-1"/>
+        <updated>2026-12-17T00:14:06.000Z</updated>
+        <summary type="html"><![CDATA[It was discovered that pylxd did not verify server certificates when
+using websocket connections to run commands and receive events. A remote
+attacker could possibly use this issue to perform a machine-in-the-middle
+attack and obtain sensitive information or spoof command output.]]></summary>
+        <author>
+            <name>Ubuntu security notices</name>
         </author>
     </entry>
     <entry>
@@ -66,6 +267,75 @@ Read the full article on nintendolife.com]]></summary>
         <updated>2026-12-16T23:48:03.000Z</updated>
         <author>
             <name>The-Snorlax-Guy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[USN-9870-1: cookie-signature vulnerability]]></title>
+        <id>https://ubuntu.com/security/notices/USN-9870-1</id>
+        <link href="https://ubuntu.com/security/notices/USN-9870-1"/>
+        <updated>2026-12-16T23:44:28.000Z</updated>
+        <summary type="html"><![CDATA[It was discovered that cookie-signature did not compare signatures in
+constant time when verifying signed cookies. A remote attacker could
+possibly use this issue to conduct a timing attack and forge signed
+cookies.]]></summary>
+        <author>
+            <name>Ubuntu security notices</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[USN-9869-1: nvi vulnerability]]></title>
+        <id>https://ubuntu.com/security/notices/USN-9869-1</id>
+        <link href="https://ubuntu.com/security/notices/USN-9869-1"/>
+        <updated>2026-12-16T23:44:13.000Z</updated>
+        <summary type="html"><![CDATA[It was discovered that nvi incorrectly handled compiling certain large
+regular expressions on 32-bit systems. An attacker could possibly use this
+issue to cause nvi to crash, resulting in a denial of service, or execute
+arbitrary code.]]></summary>
+        <author>
+            <name>Ubuntu security notices</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[USN-9865-1: game-music-emu vulnerabilities]]></title>
+        <id>https://ubuntu.com/security/notices/USN-9865-1</id>
+        <link href="https://ubuntu.com/security/notices/USN-9865-1"/>
+        <updated>2026-12-16T23:37:47.000Z</updated>
+        <summary type="html"><![CDATA[It was discovered that game-music-emu incorrectly handled AY files with an
+oversized track table. An attacker could possibly use this issue to cause
+game-music-emu to crash, resulting in a denial of service. This issue only
+affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, and Ubuntu
+20.04 LTS. (CVE-2026-111152)
+
+It was discovered that game-music-emu incorrectly handled NSF files that
+used more sound channels than expected. An attacker could possibly use this
+issue to cause game-music-emu to crash, resulting in a denial of service.
+This issue only affected Ubuntu 26.04 LTS. (CVE-2026-111153)
+
+It was discovered that game-music-emu did not properly validate the PSG
+clock rate in VGM files. An attacker could possibly use this issue to cause
+game-music-emu to crash, resulting in a denial of service, or possibly
+execute arbitrary code. (CVE-2026-151647)
+
+It was discovered that game-music-emu did not properly initialize the sound
+chip register address when processing AY files. An attacker could possibly
+use this issue to cause game-music-emu to crash, resulting in a denial of
+service, or possibly execute arbitrary code. (CVE-2026-151648)]]></summary>
+        <author>
+            <name>Ubuntu security notices</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[USN-9867-1: shadow vulnerability]]></title>
+        <id>https://ubuntu.com/security/notices/USN-9867-1</id>
+        <link href="https://ubuntu.com/security/notices/USN-9867-1"/>
+        <updated>2026-12-16T23:36:49.000Z</updated>
+        <summary type="html"><![CDATA[Matko Zlatić discovered that the account management utilities in shadow
+incorrectly handled the --prefix and --root options. If a privileged
+process passed an attacker-controlled argument to one of these utilities,
+such as a user's real name stored by AccountsService, a local attacker
+could possibly use this issue to escalate privileges.]]></summary>
+        <author>
+            <name>Ubuntu security notices</name>
         </author>
     </entry>
     <entry>
@@ -254,20 +524,6 @@ Read more]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[USN-9854-1: RRDtool vulnerability]]></title>
-        <id>https://ubuntu.com/security/notices/USN-9854-1</id>
-        <link href="https://ubuntu.com/security/notices/USN-9854-1"/>
-        <updated>2026-12-16T18:33:35.000Z</updated>
-        <summary type="html"><![CDATA[It was discovered that RRDtool's rrdcached daemon did not properly
-validate the size of CREATE requests. A local attacker with access to
-a rrdcached socket could possibly use this issue to cause rrdcached
-to crash, resulting in a denial of service, or execute arbitrary
-code.]]></summary>
-        <author>
-            <name>Ubuntu security notices</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[The State Of PlayStation 5 In 2026]]></title>
         <id>https://kotaku.com/?p=2001009956</id>
         <link href="https://kotaku.com/playstation-5-plus-2026-games-physical-discs-wolverine-2001009956"/>
@@ -372,15 +628,6 @@ Xr Scenecore Version 1.1.0-alpha03]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Best card in standard]]></title>
-        <id>157189</id>
-        <link href="https://www.pokebeach.com/forums/threads/best-card-in-standard.157189/"/>
-        <updated>2026-12-16T17:59:30.000Z</updated>
-        <author>
-            <name>Chilelord</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[X.Org Server 26.1 Released As First Major Version In Five Years]]></title>
         <id>https://www.phoronix.com/news/X.Org-Server-26.1</id>
         <link href="https://www.phoronix.com/news/X.Org-Server-26.1"/>
@@ -437,27 +684,6 @@ Read more]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[USN-9853-1: Neat VNC vulnerabilities]]></title>
-        <id>https://ubuntu.com/security/notices/USN-9853-1</id>
-        <link href="https://ubuntu.com/security/notices/USN-9853-1"/>
-        <updated>2026-12-16T16:36:35.000Z</updated>
-        <summary type="html"><![CDATA[It was discovered that Neat VNC did not properly validate the security
-type selected by a client. A remote attacker could possibly use this
-issue to bypass authentication. This issue only affected Ubuntu 22.04 LTS
-and Ubuntu 24.04 LTS. (CVE-2024-42458)
-
-It was discovered that Neat VNC incorrectly handled oversized client
-public keys in the RSA-AES security type. An unauthenticated remote
-attacker could possibly use this issue to cause Neat VNC to crash,
-resulting in a denial of service, or possibly execute arbitrary code.
-The default compiler options for affected releases should reduce the
-vulnerability to a denial of service. This issue only affected Ubuntu
-24.04 LTS and Ubuntu 26.04 LTS. (CVE-2026-42859)]]></summary>
-        <author>
-            <name>Ubuntu security notices</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Demi and the Fractured Dream's tightly woven mix of Zelda and Jak and Daxter makes its February release date all the more tantalising]]></title>
         <id>https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising</id>
         <link href="https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising"/>
@@ -493,89 +719,6 @@ Read the full article on nintendolife.com]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[USN-9852-1: pip vulnerabilities]]></title>
-        <id>https://ubuntu.com/security/notices/USN-9852-1</id>
-        <link href="https://ubuntu.com/security/notices/USN-9852-1"/>
-        <updated>2026-12-16T15:54:47.000Z</updated>
-        <summary type="html"><![CDATA[It was discovered that pip did not properly sanitize filenames provided by
-servers when downloading packages. A remote attacker could possibly use
-this issue to write files outside of the intended download directory. This
-issue only affected Ubuntu 14.04 LTS and Ubuntu 16.04 LTS. (CVE-2019-20916)
-
-It was discovered that pip did not properly check that symbolic links in
-tar archives pointed inside the extraction directory. If a user were
-tricked into installing a specially crafted package, an attacker could
-possibly use this issue to write files outside of the intended directory.
-This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS,
-Ubuntu 18.04 LTS, and Ubuntu 20.04 LTS. (CVE-2025-8869)
-
-It was discovered that pip did not properly restrict where files were
-extracted when installing …]]></summary>
-        <author>
-            <name>Ubuntu security notices</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[USN-8549-2: idna vulnerability]]></title>
-        <id>https://ubuntu.com/security/notices/USN-8549-2</id>
-        <link href="https://ubuntu.com/security/notices/USN-8549-2"/>
-        <updated>2026-12-16T15:53:44.000Z</updated>
-        <summary type="html"><![CDATA[USN-8549-1 fixed a vulnerability in idna. This update provides the
-corresponding update for Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, and
-Ubuntu 20.04 LTS.
-
-Original advisory details:
-
- It was discovered that idna did not properly reject oversized inputs
- before performing expensive processing. An attacker could possibly use
- this issue to cause idna to consume significant resources, leading to a
- denial of service.]]></summary>
-        <author>
-            <name>Ubuntu security notices</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[USN-9851-1: Python vulnerabilities]]></title>
-        <id>https://ubuntu.com/security/notices/USN-9851-1</id>
-        <link href="https://ubuntu.com/security/notices/USN-9851-1"/>
-        <updated>2026-12-16T15:37:48.000Z</updated>
-        <summary type="html"><![CDATA[It was discovered that Python's configparser module did not correctly
-handle carriage return characters in multi-line values when writing
-configuration files. An attacker could possibly use this issue to inject
-arbitrary keys and values into a configuration file. (CVE-2026-0864)
-
-It was discovered that Python's http.client module did not correctly
-validate the Content-Length and chunk size values of HTTP responses. A
-remote attacker could possibly use this issue to cause applications to
-misinterpret the contents of HTTP responses. (CVE-2026-103995)
-
-It was discovered that Python's tarfile module did not correctly validate
-link entries when the 'tar' extraction filter was used. An attacker could
-possibly use this issue to write files outside the destination directory,
-bypassing the restrict…]]></summary>
-        <author>
-            <name>Ubuntu security notices</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[USN-9850-1: Linux kernel vulnerabilities]]></title>
-        <id>https://ubuntu.com/security/notices/USN-9850-1</id>
-        <link href="https://ubuntu.com/security/notices/USN-9850-1"/>
-        <updated>2026-12-16T15:30:51.000Z</updated>
-        <summary type="html"><![CDATA[Several security issues were discovered in the Linux kernel.
-An attacker could possibly use these to compromise the system.
-This update corrects flaws in the following subsystems:
-  - IPv4 networking;
-  - Ethernet bridge;
-  - IPv6 networking;
-  - Netfilter;
-  - XFRM subsystem;
-(CVE-2026-80844, CVE-2026-99999)]]></summary>
-        <author>
-            <name>Ubuntu security notices</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[MCU Gamblers Are Crashing Out As Avengers: Doomsday Betting Market Collapses: ‘These Odds Are Insane’]]></title>
         <id>https://kotaku.com/?p=2001009894</id>
         <link href="https://kotaku.com/mcu-gamblers-are-crashing-out-as-avengers-doomsday-betting-market-collapses-these-odds-are-insane-2001009894"/>
@@ -583,104 +726,6 @@ This update corrects flaws in the following subsystems:
         <summary type="html"><![CDATA[A grim sign of an absurd future]]></summary>
         <author>
             <name>Ethan Gach</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[USN-9849-1: Linux kernel vulnerabilities]]></title>
-        <id>https://ubuntu.com/security/notices/USN-9849-1</id>
-        <link href="https://ubuntu.com/security/notices/USN-9849-1"/>
-        <updated>2026-12-16T15:30:26.000Z</updated>
-        <summary type="html"><![CDATA[Several security issues were discovered in the Linux kernel.
-An attacker could possibly use these to compromise the system.
-This update corrects flaws in the following subsystems:
-  - Network drivers;
-  - HFS+ file system;
-(CVE-2022-49519, CVE-2025-38714)]]></summary>
-        <author>
-            <name>Ubuntu security notices</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[USN-9848-1: Linux kernel vulnerability]]></title>
-        <id>https://ubuntu.com/security/notices/USN-9848-1</id>
-        <link href="https://ubuntu.com/security/notices/USN-9848-1"/>
-        <updated>2026-12-16T15:29:58.000Z</updated>
-        <summary type="html"><![CDATA[A security issue was discovered in the Linux kernel.
-An attacker could possibly use this to compromise the system.
-This update corrects flaws in the following subsystems:
-  - Bluetooth subsystem;]]></summary>
-        <author>
-            <name>Ubuntu security notices</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[USN-9847-1: Linux kernel vulnerabilities]]></title>
-        <id>https://ubuntu.com/security/notices/USN-9847-1</id>
-        <link href="https://ubuntu.com/security/notices/USN-9847-1"/>
-        <updated>2026-12-16T15:29:23.000Z</updated>
-        <summary type="html"><![CDATA[It was discovered that the Linux kernel did not properly account for the
-memory usage of POSIX file locks. A local attacker could use this to cause
-a denial of service (memory exhaustion). (CVE-2022-0480)
-
-Several security issues were discovered in the Linux kernel.
-An attacker could possibly use these to compromise the system.
-This update corrects flaws in the following subsystems:
-  - IOMMU subsystem;
-  - NVME drivers;
-  - BTRFS file system;
-  - Ethernet bridge;
-(CVE-2022-50300, CVE-2025-38676, CVE-2026-53266, CVE-2026-64320)]]></summary>
-        <author>
-            <name>Ubuntu security notices</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[USN-8101-2: Vim regression]]></title>
-        <id>https://ubuntu.com/security/notices/USN-8101-2</id>
-        <link href="https://ubuntu.com/security/notices/USN-8101-2"/>
-        <updated>2026-12-16T15:26:57.000Z</updated>
-        <summary type="html"><![CDATA[USN-8101-1 fixed vulnerabilities in Vim. The fix for CVE-2026-28417
-introduced a regression in netrw that caused it to reject valid hostnames
-when reading or writing files on remote hosts. This update fixes the
-problem.
-
-We apologize for the inconvenience.
-
-Original advisory details:
-
- Rahul Hoysala discovered that Vim did not correctly handle certain tag
- resolutions. An attacker could possibly use this issue to cause a denial
- of service. (CVE-2026-25749)
-
- It was discovered that Vim did not correctly handle processing certain
- specialKey commands. An attacker could possibly use this issue to cause a
- denial of service or execute arbitrary code. (CVE-2026-26269)
-
- Kim Dong Han discovered that Vim did not correctly handle opening certain
- URLs. If a user or system were tricked into opening a specially crafted
- file, an attacker could possibly use this issue to execute arbitrary code.
- (CVE-2026-28417)
-
- Kim Dong Han discovered that Vim did not correctly handle parsing
- Emacs-style tag files. An attacker could possibly use this issue to cause
- a denial of service. (CVE-2026-28418, CVE-2026-28419)
-
- Kim Dong Han discovered that Vim did not correctly handle processing
- maximum combining characters from Unicode supplementary planes. An
- attacker could possibly use this issue to cause a denial of service or
- execute arbitrary code. This issue only affected Ubuntu 18.04 LTS, Ubuntu
- 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS and Ubuntu 25.10.
- (CVE-2026-28420)
-
- Kim Dong Han discovered that Vim did not correctly handle swap file
- recovery. An attacker could possibly use this issue to cause a denial of
- service or execute arbitrary code. (CVE-2026-28421)
-
- Kim Dong Han discovered that Vim did not correctly handle rendering
- status lines. An attacker could possibly use this issue to cause a denial
- of service or execute arbitrary code. (CVE-2026-28422)]]></summary>
-        <author>
-            <name>Ubuntu security notices</name>
         </author>
     </entry>
     <entry>
@@ -1212,16 +1257,6 @@ Read the full article on nintendolife.com]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Time Spent Playing New Games On Steam Dropped For The Third Year In A Row]]></title>
-        <id>https://kotaku.com/?p=2001009487</id>
-        <link href="https://kotaku.com/time-spent-playing-new-games-on-steam-dropped-for-the-third-year-in-a-row-2001009487"/>
-        <updated>2026-12-16T00:05:58.000Z</updated>
-        <summary type="html"><![CDATA[A lot of players seem to be spending most of their time in games that are over 8 years old]]></summary>
-        <author>
-            <name>Zack Zwiezen</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Audio recenze: Avengers: Doomsday - 40 %]]></title>
         <id>tag:blogger.com,1999:blog-2270872860161924291.post-6160405420279137851</id>
         <link href="https://www.fffilm.cz/2026/12/audio-recenze-avengers-doomsday-40.html"/>
@@ -1631,19 +1666,6 @@ Read more]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Review: Professor Layton And The New World Of Steam (Switch 2) - A Solid Return For The Detective Duo, Despite Level-5]]></title>
-        <id>https://www.nintendolife.com/#article-210311</id>
-        <link href="https://www.nintendolife.com/reviews/nintendo-switch-2/professor-layton-and-the-new-world-of-steam"/>
-        <updated>2026-12-15T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[A true gentleman says 'down with AI'.
-I burst into tears when I heard the iconic main theme when booting up Professor Layton and The New World of Steam for the first time. I cried again when I finished it and watched those 'hand-drawn' images of Layton, Luke and friends over the credits, as seen in every mainline game.
-It wasn't because the game was particularly good, nor because it was particularly bad, but because I was aware that, because of Level-5's all-in approach to AI, the way I experience one of my all-time favourite series has been changed for good, and I don't know whether I'll ever be able to go back.
-Read the full article on nintendolife.com]]></summary>
-        <author>
-            <name>Nintendo Life | Latest Updates</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[AMD Moves Their In-House Open-Source OS To Running On Linux 7.3, Other Improvements]]></title>
         <id>https://www.phoronix.com/news/Ryzen-AI-Dev-Platform-Linux-7.3</id>
         <link href="https://www.phoronix.com/news/Ryzen-AI-Dev-Platform-Linux-7.3"/>
@@ -1692,32 +1714,6 @@ Read more]]></summary>
         <summary type="html"><![CDATA[Libinput 1.33 debuted today as the newest feature release for this input handling library used on both X.Org and Wayland based Linux desktop environments. With libinput 1.33 there are primarily three new features...]]></summary>
         <author>
             <name>Michael Larabel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Danganronpa 2's Cosy 'Island Mode' Returns In Upcoming Remake]]></title>
-        <id>https://www.nintendolife.com/#article-210612</id>
-        <link href="https://www.nintendolife.com/news/2026/12/danganronpa-2s-cosy-island-mode-returns-in-upcoming-remake"/>
-        <updated>2026-12-15T10:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Goodbye Boredom.
-Spike Chunsoft has offered up some new information on Danganronpa 2x2 ahead of its release on 14th January 2027.
-The company has confirmed that the cosy Island Mode from the original will make a return. This features a scenario in which the dastardly Monokuma never hijacks the school trip to make everyone kill each other – how lovely! Instead, you'll need to utilise your free time across a total of 50 days to build bonds with your fellow classmates, collecting Hope Fragments along the way.
-Read the full article on nintendolife.com]]></summary>
-        <author>
-            <name>Nintendo Life | Latest Updates</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Stage Tour Updated On "All Platforms Except Nintendo Switch 2"]]></title>
-        <id>https://www.nintendolife.com/#article-210610</id>
-        <link href="https://www.nintendolife.com/news/2026/12/stage-tour-updated-on-all-platforms-except-nintendo-switch-2"/>
-        <updated>2026-12-15T09:45:00.000Z</updated>
-        <summary type="html"><![CDATA[Well that's good, isn't it.
-RedOctane Games has released a hotfix for Stage Tour following a rocky, disappointing launch. The catch, however, is that it's available on "all platforms except Nintendo Switch 2".
-Our assumption is that the team weren't able to get the relevant approval to release the update quickly on Switch 2, so we'd expect at least some of the fixes listed below to be implemented in the near future. We've reached out for further clarification and will update you ASAP.
-Read the full article on nintendolife.com]]></summary>
-        <author>
-            <name>Nintendo Life | Latest Updates</name>
         </author>
     </entry>
     <entry>
@@ -2063,16 +2059,6 @@ Read more]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Postkvantové šifrování do Ubuntu 24.04 LTS]]></title>
-        <id>www.root.cz-actuality-54761</id>
-        <link href="https://www.root.cz/zpravicky/postkvantove-sifrovani-do-ubuntu-24-04-lts/?utm_source=rss&amp;utm_medium=text&amp;utm_campaign=rss"/>
-        <updated>2026-12-14T09:23:26.000Z</updated>
-        <summary type="html"><![CDATA[Ubuntu 24.04 LTS má standardní podporu do května 2029 s placenou prodlouženou podporou až do května 2034. Kvůli rozmachu umělé inteligence bylo doporučeno přejít co nejdříve na postkvantové šifrování. Canonical pro Ubuntu 24.04 připravil testovací PQC PPA, které obsahuje OpenSSL 3.5 s podporou ML-KEM, ML-DSA a SLH-DSA. Plánuje se také přidat OpenSSH 10 a GnuTLS.]]></summary>
-        <author>
-            <name>redakce@root.cz (Root.cz: Jan Fikar)</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Bato.to Domains Now Redirect Pirates to Legal Manga, Courtesy of CODA]]></title>
         <id>https://torrentfreak.com/?p=282688</id>
         <link href="https://torrentfreak.com/bato-to-domains-now-redirect-pirates-to-legal-manga-courtesy-of-coda/"/>
@@ -2081,16 +2067,6 @@ Read more]]></summary>
 From: TF, for the latest news on copyright battles, piracy and more.]]></summary>
         <author>
             <name>Ernesto Van der Sar</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[V rámci projektu Lightwell bylo opraveno přes tisíc zranitelností v knihovnách pro Javu]]></title>
-        <id>www.root.cz-actuality-54758</id>
-        <link href="https://www.root.cz/zpravicky/v-ramci-projektu-lightwell-bylo-opraveno-pres-tisic-zranitelnosti-v-knihovnach-pro-javu/?utm_source=rss&amp;utm_medium=text&amp;utm_campaign=rss"/>
-        <updated>2026-12-14T09:06:06.000Z</updated>
-        <summary type="html"><![CDATA[V květnu společnosti Red Hat a IBM společně oznámily spuštění projektu Lightwell, který má za úkol vyhledávat a opravovat bezpečnostní chyby v open-source knihovnách. Cílem je zlepšit bezpečnost dodavatelského řetězce, který je dnes velmi rozsáhlý a postavený na mnoha různých nástrojích. Software, na němž závisejí nejdůležitější systémy na světě, je mimořádně odolný, ale zároveň v sobě skrývá slabiny, říká Mike McGrath, vice prezident společnosti Red Hat.]]></summary>
-        <author>
-            <name>redakce@root.cz (Root.cz: Redakce)</name>
         </author>
     </entry>
     <entry>
@@ -2110,16 +2086,6 @@ From: TF, for the latest news on copyright battles, piracy and more.]]></summary
         <updated>2026-12-14T05:00:00.000Z</updated>
         <author>
             <name>xkcd.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[PureDarwin 2026.12 Released - First Version In 8 Years, Built Off Apple Open-Source Code]]></title>
-        <id>https://www.phoronix.com/news/PureDarwin-2026.12</id>
-        <link href="https://www.phoronix.com/news/PureDarwin-2026.12"/>
-        <updated>2026-12-14T01:41:55.000Z</updated>
-        <summary type="html"><![CDATA[Coming as a surprise today is a new version of PureDarwin, the community project building off Apple's open-source Darwin releases with the XNU kernel and Unix components ultimately powering macOS.  After an eight year hiatus, this two decade old open-source project is out with a new version...]]></summary>
-        <author>
-            <name>Michael Larabel</name>
         </author>
     </entry>
     <entry>
@@ -4098,23 +4064,6 @@ Xr Scenecore Version 1.1.0-alpha02]]></summary>
         <summary type="html"><![CDATA[Dobře napsané, natočené i zahrané. A nečekaně humorné, v některých chvílích téměř dosahující vtipnosti "Eda Wooda". A to nejsem žádný velký fanoušek série "Rocky" ani Stalloneho. (Ilča 80 %)]]></summary>
         <author>
             <name>noreply@blogger.com (Unknown)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Extra, extra! Tonight is Hollywood Monsters!]]></title>
-        <id>https://www.scummvm.org/news/archive/#2026-11-17</id>
-        <link href="https://www.scummvm.org/news/20261117/"/>
-        <updated>2026-11-17T19:00:00.000Z</updated>
-        <summary type="html"><![CDATA[The ScummVM Team is pleased to announce that Hollywood Monsters, the 1997 point-and-click comedy adventure by Pendulo Studios, is ready for public testing!
-In a world where the monsters of the silver screen aren't special effects but real-life stars, Frankenstein's monster, the Mummy, Dracula and friends are working actors. Every year the industry honors them at the glamorous Hollywood Monsters awards gala. Reporters Ron Ashman and Sue Bergman of The Quill are sent to cover the ceremony, but when Sue vanishes while chasing a much bigger story, it's up to Ron to follow the trail from the backlots of Hollywood to Scotland, Switzerland, Australia and beyond.
-Hollywood Monsters is a classic verb-based adventure full of absurd characters, affectionate parodies of the golden age of monster movies, and puzzles that range from inventory combinations to conversations with bizarre characters.
-The game was only ever released in Spanish and Italian, but that's no longer a language barrier: ScummVM includes a complete set of English subtitles, so you can now enjoy Ron and Sue's adventure.
-For this testing period, ScummVM supports the Spanish and Italian original releases, as well as the corresponding demos. As usual, you will need the original game data files to play.
-To join the test, grab a recent daily development build, add your game directory to ScummVM, and play through the game. Please report any problems you encounter on our issue tracker, following our bug submission guidelines. Screenshots and saved games demonstrating an issue are always helpful.
-Are you ready to get the scoop of the century?
->]]></summary>
-        <author>
-            <name>nospam@scummvm.org (gu3)</name>
         </author>
     </entry>
 </feed>
