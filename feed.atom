@@ -1,17 +1,157 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-17T20:13:30.395Z</id>
+    <id>urn:2026-12-18T01:09:06.337Z</id>
     <title>Pitlovo RSS</title>
-    <updated>2026-12-17T20:13:30.395Z</updated>
+    <updated>2026-12-18T01:09:06.337Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
         <title type="html"><![CDATA[“Prize Pack Series Ten” to Release in January, Full Set List Revealed!]]></title>
         <id>157209</id>
         <link href="https://www.pokebeach.com/forums/threads/%E2%80%9Cprize-pack-series-ten%E2%80%9D-to-release-in-january-full-set-list-revealed.157209/"/>
-        <updated>2026-12-17T19:51:45.000Z</updated>
+        <updated>2026-12-18T00:28:33.000Z</updated>
         <author>
             <name>Water Pokémon Master</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[“Mega Lucario Z ex Premium Collection” Revealed for March!]]></title>
+        <id>157208</id>
+        <link href="https://www.pokebeach.com/forums/threads/%E2%80%9Cmega-lucario-z-ex-premium-collection%E2%80%9D-revealed-for-march.157208/"/>
+        <updated>2026-12-18T00:25:24.000Z</updated>
+        <author>
+            <name>Water Pokémon Master</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Steam’s Big Holiday Winter Sale Features A Ton Of Great Games Under $20]]></title>
+        <id>https://kotaku.com/?p=2001010420</id>
+        <link href="https://kotaku.com/steams-big-holiday-winter-sale-features-a-ton-of-great-games-under-20-2001010420"/>
+        <updated>2026-12-18T00:00:16.000Z</updated>
+        <summary type="html"><![CDATA[You don't have to spend much on Steam to play games like Halo, Witcher 3, Mass Effect, Esoteric Ebb, Blue Prince, and GTA]]></summary>
+        <author>
+            <name>Zack Zwiezen</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mega Evolution TCG Stacking Tins Revealed for March!]]></title>
+        <id>157210</id>
+        <link href="https://www.pokebeach.com/forums/threads/mega-evolution-tcg-stacking-tins-revealed-for-march.157210/"/>
+        <updated>2026-12-17T23:30:32.000Z</updated>
+        <author>
+            <name>Water Pokémon Master</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The State Of Nintendo Switch 2 (And 1, I Guess) In 2026]]></title>
+        <id>https://kotaku.com/?p=2001010009</id>
+        <link href="https://kotaku.com/the-state-of-nintendo-switch-2-and-1-i-guess-in-2026-2001010009"/>
+        <updated>2026-12-17T23:30:10.000Z</updated>
+        <summary type="html"><![CDATA[Getting N-to it]]></summary>
+        <author>
+            <name>Rebekah Valentine</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Konec éry linuxových distribucí? Ale kdeže, záplava AI aplikací je vrací do hry!]]></title>
+        <id>www.root.cz-text-20488</id>
+        <link href="https://www.root.cz/clanky/konec-ery-linuxovych-distribuci-ale-kdeze-zaplava-ai-aplikaci-je-vraci-do-hry/?utm_source=rss&amp;utm_medium=text&amp;utm_campaign=rss"/>
+        <updated>2026-12-17T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Mají se Ubuntu a spol bát, toho co AI smršť přinese? Nikoli, je to pro ně naopak příležitost opět vyniknout a ukázat, že lidský faktor je stále potřeba.]]></summary>
+        <author>
+            <name>redakce@root.cz (Root.cz: David Ježek)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Oh No, After 70 Hours I Think I Have To Start Fire Emblem: Fortune’s Weave Over]]></title>
+        <id>https://kotaku.com/?p=2001010411</id>
+        <link href="https://kotaku.com/i-think-i-have-to-start-fire-emblem-fortunes-weave-over-2001010411"/>
+        <updated>2026-12-17T22:15:46.000Z</updated>
+        <summary type="html"><![CDATA[It's too much game]]></summary>
+        <author>
+            <name>Ash Parrish</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sony Says PS5 Is Doing So Well It Doesn’t Need To ‘Aggressively’ Push A ‘Generational Transition’ Ahead Of PS6]]></title>
+        <id>https://kotaku.com/?p=2001010413</id>
+        <link href="https://kotaku.com/sony-says-ps5-is-doing-so-well-it-doesnt-need-to-aggressively-push-a-generational-transition-ahead-of-ps6-2001010413"/>
+        <updated>2026-12-17T21:49:12.000Z</updated>
+        <summary type="html"><![CDATA[The PlayStation maker seems content to build on its existing install base]]></summary>
+        <author>
+            <name>Ethan Gach</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[USN-9882-1: ldb vulnerability]]></title>
+        <id>https://ubuntu.com/security/notices/USN-9882-1</id>
+        <link href="https://ubuntu.com/security/notices/USN-9882-1"/>
+        <updated>2026-12-17T21:25:54.000Z</updated>
+        <summary type="html"><![CDATA[It was discovered that ldb did not check whether a request had timed out
+while evaluating search filters, which could result in Samba not
+enforcing MaxQueryDuration in AD DC configurations. An attacker could
+possibly use this issue to cause Samba to use excessive resources,
+leading to a denial of service.]]></summary>
+        <author>
+            <name>Ubuntu security notices</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Report: Crusader Kings Publisher Tells Employees That Using AI Is No Longer A ‘Personal Choice’ And That ‘Refusing Has Consequences’]]></title>
+        <id>https://kotaku.com/?p=2001010382</id>
+        <link href="https://kotaku.com/report-crusader-kings-publisher-tells-employees-that-using-ai-is-no-longer-a-personal-choice-and-that-refusing-has-consequences-2001010382"/>
+        <updated>2026-12-17T21:15:39.000Z</updated>
+        <summary type="html"><![CDATA[Paradox Interactive is moving forward with AI even as fans revolt]]></summary>
+        <author>
+            <name>Ethan Gach</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Intel Releases Slim Bootloader 26.06 With New Platform Support & Capabilities]]></title>
+        <id>https://www.phoronix.com/news/Slim-Bootloader-26.06</id>
+        <link href="https://www.phoronix.com/news/Slim-Bootloader-26.06"/>
+        <updated>2026-12-17T21:13:21.000Z</updated>
+        <summary type="html"><![CDATA[It's been quite a while since hearing much out of Slim Bootloader as the open-source project started by Intel back in 2018 as an EFI implementation based on Coreboot and designed to be secure, lightweight, and optimized...]]></summary>
+        <author>
+            <name>Michael Larabel</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Empoleon ex in new meta]]></title>
+        <id>157193</id>
+        <link href="https://www.pokebeach.com/forums/threads/empoleon-ex-in-new-meta.157193/"/>
+        <updated>2026-12-17T20:58:13.000Z</updated>
+        <author>
+            <name>CrazyCool3</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sony CEO Says AI May ‘Reduce Costs,’ But The Company Won’t Rely On The Tech As It’s Not ‘Distinctive’ And ‘There’s Already More Than Enough Content’]]></title>
+        <id>https://kotaku.com/?p=2001010376</id>
+        <link href="https://kotaku.com/sony-ceo-says-ai-may-reduce-costs-but-the-company-wont-rely-on-the-tech-as-its-not-distinctive-and-theres-already-more-than-enough-content-2001010376"/>
+        <updated>2026-12-17T20:45:40.000Z</updated>
+        <summary type="html"><![CDATA[Hiroki Totoki doesn't seem concerned that AI will 'disrupt' creative industries in the future, as there's already 'an enormous amount of music, games, films, and shows out there']]></summary>
+        <author>
+            <name>Lewis Parker</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[New Twitch CEO Is Already Getting Pestered About Banning Certain Streamers]]></title>
+        <id>https://kotaku.com/?p=2001010380</id>
+        <link href="https://kotaku.com/new-twitch-ceo-is-already-getting-pestered-about-banning-certain-streamers-2001010380"/>
+        <updated>2026-12-17T20:24:56.000Z</updated>
+        <summary type="html"><![CDATA[Bro hasn't even clocked in yet]]></summary>
+        <author>
+            <name>Ash Parrish</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Made a daily “guess the card” game for collectors. How well do you know your sets?]]></title>
+        <id>157118</id>
+        <link href="https://www.pokebeach.com/forums/threads/made-a-daily-%E2%80%9Cguess-the-card%E2%80%9D-game-for-collectors-how-well-do-you-know-your-sets.157118/"/>
+        <updated>2026-12-17T20:24:12.000Z</updated>
+        <author>
+            <name>mistandmythllc</name>
         </author>
     </entry>
     <entry>
@@ -22,24 +162,6 @@
         <summary type="html"><![CDATA[Ubuntu 27.04 "second T-Rex" Snapshot 2 is now available for testing as the newest monthly snapshot of this next Ubuntu Linux release...]]></summary>
         <author>
             <name>Michael Larabel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mega Evolution TCG Stacking Tins Revealed for March!]]></title>
-        <id>157210</id>
-        <link href="https://www.pokebeach.com/forums/threads/mega-evolution-tcg-stacking-tins-revealed-for-march.157210/"/>
-        <updated>2026-12-17T19:34:38.000Z</updated>
-        <author>
-            <name>Water Pokémon Master</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Made a daily “guess the card” game for collectors. How well do you know your sets?]]></title>
-        <id>157118</id>
-        <link href="https://www.pokebeach.com/forums/threads/made-a-daily-%E2%80%9Cguess-the-card%E2%80%9D-game-for-collectors-how-well-do-you-know-your-sets.157118/"/>
-        <updated>2026-12-17T19:25:39.000Z</updated>
-        <author>
-            <name>mistandmythllc</name>
         </author>
     </entry>
     <entry>
@@ -85,15 +207,6 @@ Read the full article on nintendolife.com]]></summary>
         <updated>2026-12-17T18:28:24.000Z</updated>
         <author>
             <name>Chilelord</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[“Mega Lucario Z ex Premium Collection” Revealed for March!]]></title>
-        <id>157208</id>
-        <link href="https://www.pokebeach.com/forums/threads/%E2%80%9Cmega-lucario-z-ex-premium-collection%E2%80%9D-revealed-for-march.157208/"/>
-        <updated>2026-12-17T18:10:43.000Z</updated>
-        <author>
-            <name>Water Pokémon Master</name>
         </author>
     </entry>
     <entry>
@@ -193,6 +306,20 @@ closed issues.]]></summary>
         <summary type="html"><![CDATA['[AI]'s also, honestly, not that much cheaper']]></summary>
         <author>
             <name>Rebekah Valentine</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[USN-9881-1: talloc vulnerability]]></title>
+        <id>https://ubuntu.com/security/notices/USN-9881-1</id>
+        <link href="https://ubuntu.com/security/notices/USN-9881-1"/>
+        <updated>2026-12-17T17:10:23.000Z</updated>
+        <summary type="html"><![CDATA[Andrew Bartlett discovered that talloc incorrectly handled large element
+counts in its array allocation functions, which could result in a
+smaller buffer being allocated than requested. An attacker could
+possibly use this issue to cause a program using talloc to crash,
+resulting in a denial of service, or possibly execute arbitrary code.]]></summary>
+        <author>
+            <name>Ubuntu security notices</name>
         </author>
     </entry>
     <entry>
@@ -924,32 +1051,6 @@ Read the full article on nintendolife.com]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[USN-9870-1: cookie-signature vulnerability]]></title>
-        <id>https://ubuntu.com/security/notices/USN-9870-1</id>
-        <link href="https://ubuntu.com/security/notices/USN-9870-1"/>
-        <updated>2026-12-16T23:44:28.000Z</updated>
-        <summary type="html"><![CDATA[It was discovered that cookie-signature did not compare signatures in
-constant time when verifying signed cookies. A remote attacker could
-possibly use this issue to conduct a timing attack and forge signed
-cookies.]]></summary>
-        <author>
-            <name>Ubuntu security notices</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[USN-9869-1: nvi vulnerability]]></title>
-        <id>https://ubuntu.com/security/notices/USN-9869-1</id>
-        <link href="https://ubuntu.com/security/notices/USN-9869-1"/>
-        <updated>2026-12-16T23:44:13.000Z</updated>
-        <summary type="html"><![CDATA[It was discovered that nvi incorrectly handled compiling certain large
-regular expressions on 32-bit systems. An attacker could possibly use this
-issue to cause nvi to crash, resulting in a denial of service, or execute
-arbitrary code.]]></summary>
-        <author>
-            <name>Ubuntu security notices</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Classic Halo Lead Is Now Helping Build Activision’s New Halo]]></title>
         <id>https://kotaku.com/?p=2001010042</id>
         <link href="https://kotaku.com/classic-halo-lead-is-now-helping-build-activisions-new-halo-2001010042"/>
@@ -990,16 +1091,6 @@ arbitrary code.]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Avengers: Secret Wars Won’t Change Based On Fan Response To Doomsday: ‘It’s Just Generally Bad Policy’]]></title>
-        <id>https://kotaku.com/?p=2001010033</id>
-        <link href="https://kotaku.com/avengers-doomsday-secret-wars-russo-changes-rewrites-reshoots-2001010033"/>
-        <updated>2026-12-16T22:30:27.000Z</updated>
-        <summary type="html"><![CDATA[Doomsday is on track to be one of Marvel’s worst-reviewed films]]></summary>
-        <author>
-            <name>Kenneth Shepard</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Mega Man: Dual Override Gets A Final Release Date In New Trailer]]></title>
         <id>https://www.nintendolife.com/#article-210712</id>
         <link href="https://www.nintendolife.com/news/2026/12/mega-man-dual-override-gets-a-final-release-date-in-new-trailer"/>
@@ -1010,36 +1101,6 @@ Pre-orders have gone live, with Capcom offering up a standard edition at $39.99 
 Read the full article on nintendolife.com]]></summary>
         <author>
             <name>Nintendo Life | Latest Updates</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Viral Sim Shows What It’s Really Like Living With ADHD]]></title>
-        <id>https://kotaku.com/?p=2001009973</id>
-        <link href="https://kotaku.com/viral-sim-shows-what-its-really-like-living-with-adhd-2001009973"/>
-        <updated>2026-12-16T22:00:21.000Z</updated>
-        <summary type="html"><![CDATA[We don't talk enough about how stressful making coffee is for the ADHD community]]></summary>
-        <author>
-            <name>Lewis Parker</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google Says It Won’t Force Schools To Use AI That Can Spy On Kids After Agreeing To $1 Billion FTC Settlement]]></title>
-        <id>https://kotaku.com/?p=2001010014</id>
-        <link href="https://kotaku.com/google-says-it-wont-force-schools-to-use-ai-that-can-spy-on-kids-after-agreeing-to-1-billion-ftc-settlement-2001010014"/>
-        <updated>2026-12-16T21:30:35.000Z</updated>
-        <summary type="html"><![CDATA[Well that's nice]]></summary>
-        <author>
-            <name>Ethan Gach</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Marathon Is Getting A Free Starter Edition For Its One-Year Anniversary]]></title>
-        <id>https://kotaku.com/?p=2001010008</id>
-        <link href="https://kotaku.com/marathon-is-getting-a-free-starter-edition-for-its-one-year-anniversary-2001010008"/>
-        <updated>2026-12-16T21:00:09.000Z</updated>
-        <summary type="html"><![CDATA[Bungie's extraction shooter will be free to try again soon]]></summary>
-        <author>
-            <name>Ethan Gach</name>
         </author>
     </entry>
     <entry>
@@ -1064,16 +1125,6 @@ From: TF, for the latest news on copyright battles, piracy and more.]]></summary
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Riku Was Always The Best Part Of Kingdom Hearts 1]]></title>
-        <id>https://kotaku.com/?p=2001010000</id>
-        <link href="https://kotaku.com/riku-was-always-the-best-part-of-kingdom-hearts-1-2001010000"/>
-        <updated>2026-12-16T20:30:41.000Z</updated>
-        <summary type="html"><![CDATA[Though Sora’s friend and rival isn’t the focus, he’s the beating heart at the center]]></summary>
-        <author>
-            <name>Kenneth Shepard</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[DOOM VFR – Doom ve virtuální realitě]]></title>
         <id>https://www.high-voltage.cz/?p=64315</id>
         <link href="https://www.high-voltage.cz/2026/doom-vfr-doom-ve-virtualni-realite/"/>
@@ -1094,16 +1145,6 @@ From: TF, for the latest news on copyright battles, piracy and more.]]></summary
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Sorry, Avengers: Doomsday Made Storied Actor Sir Ian McKellen Say What Now?]]></title>
-        <id>https://kotaku.com/?p=2001009982</id>
-        <link href="https://kotaku.com/avengers-doomsday-ian-mckellen-magneto-douchebag-line-2001009982"/>
-        <updated>2026-12-16T19:40:20.000Z</updated>
-        <summary type="html"><![CDATA[Are the Russo brothers not embarrassed asking legends to say this nonsense?]]></summary>
-        <author>
-            <name>Kenneth Shepard</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[RADV Vulkan Driver Sees Fixes For Sparse Support On GCN 1.0 GPUs]]></title>
         <id>https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse</id>
         <link href="https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse"/>
@@ -1111,16 +1152,6 @@ From: TF, for the latest news on copyright battles, piracy and more.]]></summary
         <summary type="html"><![CDATA[Last Christmas was the exciting change for Linux 6.19 that moved GCN 1.0/1.1 GPUs from the legacy Radeon driver to AMDGPU driver by default and in turn delivering better performance and also allowing RADV Vulkan support to work. This Christmas, Timur Kristóf of Valve's Linux graphics team has another special present for those still relying on the GFX6 / GCN 1.0 era graphics cards on Linux...]]></summary>
         <author>
             <name>Michael Larabel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[One Video Game Console Actually Got A Price Cut In 2026]]></title>
-        <id>https://kotaku.com/?p=2001009961</id>
-        <link href="https://kotaku.com/one-video-game-console-actually-got-a-price-cut-in-2026-2001009961"/>
-        <updated>2026-12-16T19:00:58.000Z</updated>
-        <summary type="html"><![CDATA[The Playdate is finishing the year cheaper than it started]]></summary>
-        <author>
-            <name>Ethan Gach</name>
         </author>
     </entry>
     <entry>
@@ -2042,16 +2073,6 @@ Read more]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Libinput 1.33 Released With Click Lock Feature, Left-Right-None Tap]]></title>
-        <id>https://www.phoronix.com/news/libinput-1.33</id>
-        <link href="https://www.phoronix.com/news/libinput-1.33"/>
-        <updated>2026-12-15T10:38:00.000Z</updated>
-        <summary type="html"><![CDATA[Libinput 1.33 debuted today as the newest feature release for this input handling library used on both X.Org and Wayland based Linux desktop environments. With libinput 1.33 there are primarily three new features...]]></summary>
-        <author>
-            <name>Michael Larabel</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Raspberry Pi 4 se dočká podpory jumbo frames v linuxovém jádře]]></title>
         <id>www.root.cz-actuality-54791</id>
         <link href="https://www.root.cz/zpravicky/raspberry-pi-4-se-docka-podpory-jumbo-frames-v-linuxovem-jadre/?utm_source=rss&amp;utm_medium=text&amp;utm_campaign=rss"/>
@@ -2715,16 +2736,6 @@ reports, which help us to make Android Studio better. If you encounter a problem
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Linux dostává rychlejší sestavování jádra, s HFS/HFS+ si poradí i po roce 2040]]></title>
-        <id>www.root.cz-text-20462</id>
-        <link href="https://www.root.cz/clanky/linux-dostava-rychlejsi-sestavovani-jadra-s-hfs-hfsplus-si-poradi-i-po-roce-2040/?utm_source=rss&amp;utm_medium=text&amp;utm_campaign=rss"/>
-        <updated>2026-12-10T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Příprava TPM na post-kvantovou kryptografii, podpora grafických jader Qualcomm Adreno 829 a Adreno 753, HFS/HFS+ s úpravami, které už Apple nenabídne, oficiální podpora Xe3P GPU v Intel Nova Lake P. To vše v rámci příprav jádra Linux 7.5.]]></summary>
-        <author>
-            <name>redakce@root.cz (Root.cz: David Ježek)</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Boomer shooter turned dungeon crawler Dungeons of DUSK sets its bloody sights on an early access release window]]></title>
         <id>https://www.rockpapershotgun.com/boomer-shooter-turned-dungeon-crawler-dungeons-of-dusk-sets-its-bloody-sights-on-an-early-access-release-window</id>
         <link href="https://www.rockpapershotgun.com/boomer-shooter-turned-dungeon-crawler-dungeons-of-dusk-sets-its-bloody-sights-on-an-early-access-release-window"/>
@@ -2979,15 +2990,6 @@ Read more]]></summary>
 From: TF, for the latest news on copyright battles, piracy and more.]]></summary>
         <author>
             <name>Ernesto Van der Sar</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bounce on It! – Precious Trolley is So Back!]]></title>
-        <id>157177</id>
-        <link href="https://www.pokebeach.com/forums/threads/bounce-on-it-%E2%80%93-precious-trolley-is-so-back.157177/"/>
-        <updated>2026-12-10T02:46:49.000Z</updated>
-        <author>
-            <name>Water Pokémon Master</name>
         </author>
     </entry>
     <entry>
