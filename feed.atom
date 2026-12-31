@@ -1,10 +1,137 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-31T00:49:15.459Z</id>
+    <id>urn:2026-12-31T08:52:45.053Z</id>
     <title>Pitlovo RSS</title>
-    <updated>2026-12-31T00:49:15.459Z</updated>
+    <updated>2026-12-31T08:52:45.053Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Stará chyba v glibc umožňuje povýšit oprávnění na roota bez znalosti hesla]]></title>
+        <id>www.root.cz-actuality-54997</id>
+        <link href="https://www.root.cz/zpravicky/stara-chyba-v-glibc-umoznuje-povysit-opravneni-na-roota-bez-znalosti-hesla/?utm_source=rss&amp;utm_medium=text&amp;utm_campaign=rss"/>
+        <updated>2026-12-31T08:34:00.000Z</updated>
+        <summary type="html"><![CDATA[Chyba nazvaná glib*hit umožňuje za určitých podmínek získat na Linuxu oprávnění roota bez zadání hesla. Zranitelnost se týká glibc, základní knihovny používané většinou linuxových distribucí. Nejde o vzdálený průnik přes síť, útočník musí mít možnost spustit na systému program a ovlivnit jeho prostředí. Problém výzkumníci předvedli na nástroji su, který se pokusili spustit s neplatnou volbou.]]></summary>
+        <author>
+            <name>redakce@root.cz (Root.cz: Petr Krčmář)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Post Rotation Tournament?]]></title>
+        <id>157221</id>
+        <link href="https://www.pokebeach.com/forums/threads/post-rotation-tournament.157221/"/>
+        <updated>2026-12-31T08:29:35.000Z</updated>
+        <author>
+            <name>The-Snorlax-Guy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026 in Review: Anna’s Archive, Cox, HiAnime, AI Torrents, and DNS Piracy Blocking]]></title>
+        <id>https://torrentfreak.com/?p=283070</id>
+        <link href="https://torrentfreak.com/2026-in-review-annas-archive-cox-hianime-ai-torrents-and-dns-piracy-blocking/"/>
+        <updated>2026-12-31T07:54:04.000Z</updated>
+        <summary type="html"><![CDATA[What a year 2026 has been. Anna's Archive went dark, the Supreme Court sided with Internet provider Cox in its billion-dollar piracy battle, and HiAnime's operators were sentenced to prison. Elsewhere, several DNS resolvers decided to pull their services over blocking orders, while AI companies had to explain their torrenting habits in court. And that's just the tip of the iceberg.
+From: TF, for the latest news on copyright battles, piracy and more.]]></summary>
+        <author>
+            <name>Ernesto Van der Sar</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ConfusedTCP: čtrnáct let stará chyba umožňuje vzdálené poškození paměti linuxového jádra]]></title>
+        <id>www.root.cz-actuality-54994</id>
+        <link href="https://www.root.cz/zpravicky/confusedtcp-ctrnact-let-stara-chyba-umoznuje-vzdalene-poskozeni-pameti-linuxoveho-jadra/?utm_source=rss&amp;utm_medium=text&amp;utm_campaign=rss"/>
+        <updated>2026-12-31T07:41:00.000Z</updated>
+        <summary type="html"><![CDATA[Bezpečnostní výzkumník Juan Agustin Niccolini zveřejnil v konferenci oss-security informace o zranitelnosti linuxového jádra nazvané ConfusedTCP (CVE-2026-157840, CVSS 8,1). Chyba typu type confusion v implementaci TCP/IP umožňuje vzdálenému neautentizovanému útočníkovi poškodit paměť jádra, a to i ve výchozí konfiguraci. Ohroženy jsou zejména servery využívající současně IPv4 a IPv6 s otevřeným TCP portem.]]></summary>
+        <author>
+            <name>redakce@root.cz (Root.cz: Mlčící menšina)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Let's get a thread going for a list of every potentially useful tcg card.]]></title>
+        <id>155949</id>
+        <link href="https://www.pokebeach.com/forums/threads/lets-get-a-thread-going-for-a-list-of-every-potentially-useful-tcg-card.155949/"/>
+        <updated>2026-12-31T07:37:26.000Z</updated>
+        <author>
+            <name>Flailing Karp</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Konec Opsgenie se posouvá na 15. prosince 2027, Atlassian ale uvádí dvě data]]></title>
+        <id>www.root.cz-actuality-54991</id>
+        <link href="https://www.root.cz/zpravicky/konec-opsgenie-se-posouva-na-15-prosince-2027-atlassian-ale-uvadi-dve-data/?utm_source=rss&amp;utm_medium=text&amp;utm_campaign=rss"/>
+        <updated>2026-12-31T06:53:00.000Z</updated>
+        <summary type="html"><![CDATA[Atlassian ukončí nástroj na správu pohotovostních služeb a upozornění na IT incidenty Opsgenie až 15. prosince 2027, ne 5. dubna, jak původně oznámil. Nové datum uvádí stránka o migraci, zatímco licenční stránka stále zmiňuje duben. Na dotaz Atlassian písemně potvrdil datum, že platí prosinec, a to pro všechny zákazníky, kteří ještě nedokončili přechod. Po tomto datu bude služba vypnuta a nepřenesená data smazána.]]></summary>
+        <author>
+            <name>redakce@root.cz (Root.cz: Jan Lilák)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sonic Racing: CrossWorlds Balance Update Announced For January]]></title>
+        <id>https://www.nintendolife.com/#article-211096</id>
+        <link href="https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january"/>
+        <updated>2026-12-31T03:00:00.000Z</updated>
+        <summary type="html"><![CDATA["We received a wide range of feedback from players".
+
+Sonic Racing: CrossWorlds has been a fun ride so far, but on the competitive front recently there has been some feedback from players, including "World Championship competitors".
+Read the full article on nintendolife.com]]></summary>
+        <author>
+            <name>Nintendo Life | Latest Updates</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GNU Hurd Achieves Booting In UEFI - Early Support Too For Booting From An NVMe SSD]]></title>
+        <id>https://www.phoronix.com/news/GNU-Hurd-NVMe-SSD-UEFI</id>
+        <link href="https://www.phoronix.com/news/GNU-Hurd-NVMe-SSD-UEFI"/>
+        <updated>2026-12-31T02:36:00.000Z</updated>
+        <summary type="html"><![CDATA[While it was only earlier today that the GNU Hurd Q3-2026 status report was published, hours later the Q4-2026 status report was publishes ahead of New Year's Eve. The major milestone this quarter is GNU Hurd finally booting on UEFI and also achieving a successful boot from an NVMe SSD although the overall hardware support remains poor...]]></summary>
+        <author>
+            <name>Michael Larabel</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Special English TCG Set to Release in April, Ending the Mega Evolution Series!]]></title>
+        <id>157226</id>
+        <link href="https://www.pokebeach.com/forums/threads/special-english-tcg-set-to-release-in-april-ending-the-mega-evolution-series.157226/"/>
+        <updated>2026-12-31T02:27:52.000Z</updated>
+        <author>
+            <name>Water Pokémon Master</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hamster Corporation Releases Its Final Arcade Archives Game Of 2026]]></title>
+        <id>https://www.nintendolife.com/#article-211095</id>
+        <link href="https://www.nintendolife.com/news/2026/12/hamster-corporation-releases-its-final-arcade-archives-game-of-2026"/>
+        <updated>2026-12-31T02:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Experience non-stop thrills with Kung-Fu Taikun.
+Hamster Corporation had another amazing year reviving retro releases, and to end the year, it's released Arcade Archives Kung-Fu Taikun.
+This action game, delivering "non-stop thrills and excitement", was first released by Seibu Kaihatsu in 1984. It sees you take control of Chen and Kimpo as you knock on doors to reveal items, form pairs and make a golden egg appear.
+Read the full article on nintendolife.com]]></summary>
+        <author>
+            <name>Nintendo Life | Latest Updates</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Intel Graphics, NVIDIA Vera & Ryzen 9 9950X3D2 Topped 2026 For Linux Fans]]></title>
+        <id>https://www.phoronix.com/news/Top-Phoronix-Articles-2026</id>
+        <link href="https://www.phoronix.com/news/Top-Phoronix-Articles-2026"/>
+        <updated>2026-12-31T01:46:46.000Z</updated>
+        <summary type="html"><![CDATA[So far this year on Phoronix were 229 original Linux hardware reviews / multi-page featured benchmark articles (a 230th still should be out tomorrow...) with a wide range of CPU, GPU, and other hardware testing plus kernel performance benchmarks, Linux distribution performance tests, and more. Here is what attracted the most reader interest in 2026...]]></summary>
+        <author>
+            <name>Michael Larabel</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA["We Will Take Firm Action" - Spike Chunsoft Responds To Danganronpa 2x2 Leaks]]></title>
+        <id>https://www.nintendolife.com/#article-211093</id>
+        <link href="https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks"/>
+        <updated>2026-12-31T01:00:00.000Z</updated>
+        <summary type="html"><![CDATA["We kindly ask that you refrain from watching".
+Danganronpa 2x2 is set to launch on the Switch 1 & 2 early next year, but it seems footage of the title is already circulating after a leak.
+The team at Spike Chunsoft has now addressed this in an official statement to its community. It asks fans to refrain from watching, sharing, distributing, or generally interacting with these leaks.
+Read the full article on nintendolife.com]]></summary>
+        <author>
+            <name>Nintendo Life | Latest Updates</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Box64 0.4.6 Released With Scalability Fixes, Better Non-4K Pagesize Handling]]></title>
         <id>https://www.phoronix.com/news/Box64-0.4.6-Released</id>
@@ -192,15 +319,6 @@ Read the full article on nintendolife.com]]></summary>
         <updated>2026-12-30T17:24:58.000Z</updated>
         <author>
             <name>NovaAcerola</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Special English TCG Set to Release in April, Ending the Mega Evolution Series!]]></title>
-        <id>157226</id>
-        <link href="https://www.pokebeach.com/forums/threads/special-english-tcg-set-to-release-in-april-ending-the-mega-evolution-series.157226/"/>
-        <updated>2026-12-30T17:22:53.000Z</updated>
-        <author>
-            <name>Water Pokémon Master</name>
         </author>
     </entry>
     <entry>
@@ -653,6 +771,15 @@ Following the initial announcement trailer of the "all-new adventure", and the n
 Read the full article on nintendolife.com]]></summary>
         <author>
             <name>Nintendo Life | Latest Updates</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Full Control]]></title>
+        <id>https://xkcd.com/3344/</id>
+        <link href="https://xkcd.com/3344/"/>
+        <updated>2026-12-30T05:00:00.000Z</updated>
+        <author>
+            <name>xkcd.com</name>
         </author>
     </entry>
     <entry>
@@ -1491,15 +1618,6 @@ Read the full article on nintendolife.com]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Post Rotation Tournament?]]></title>
-        <id>157221</id>
-        <link href="https://www.pokebeach.com/forums/threads/post-rotation-tournament.157221/"/>
-        <updated>2026-12-28T05:59:00.000Z</updated>
-        <author>
-            <name>The-Snorlax-Guy</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Leap Seconds]]></title>
         <id>https://xkcd.com/3343/</id>
         <link href="https://xkcd.com/3343/"/>
@@ -1531,51 +1649,12 @@ Read the full article on nintendolife.com]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Sonic Racing: CrossWorlds 'Year Two' Might Be Getting More Free Characters Than Expected]]></title>
-        <id>https://www.nintendolife.com/#article-211038</id>
-        <link href="https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected"/>
-        <updated>2026-12-28T02:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Who else would you like to see join the race?
-Sonic Racing: CrossWorlds is now in its second season of DLC, and while Sega has already given fans a rough idea of what to expect in terms of free and paid content, it seems one other surprise may have been revealed.
-In the original "Year Two" announcement, Sega revealed eight more free racers would be added (one of these included the McLaren Racing version of Sonic). Now, in what appears to be an updated graphic on the official Steam game page, there's an additional slot, bumping up the total free character count in season two to nine slots.
-Read the full article on nintendolife.com]]></summary>
-        <author>
-            <name>Nintendo Life | Latest Updates</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Atlus To Celebrate 35 Years Of Shin Megami Tensei In 2027]]></title>
-        <id>https://www.nintendolife.com/#article-211037</id>
-        <link href="https://www.nintendolife.com/news/2026/12/atlus-to-celebrate-35-years-of-shin-megami-tensei-in-2027"/>
-        <updated>2026-12-28T01:00:00.000Z</updated>
-        <summary type="html"><![CDATA["We hope to make 2027 a year of celebration".
-More anniversary celebrations are on the way in 2027, and next year in October, the developer Atlus will celebrate the 35th anniversary of its JRPG series, Shin Megami Tensei.
-Ahead of the new year, Atlus producer Shinjiro Takata has shared a message about this anniversary and also thanked fans for supporting the series over the years.
-Read the full article on nintendolife.com]]></summary>
-        <author>
-            <name>Nintendo Life | Latest Updates</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[The "Look What I Pulled" & Pull Rates Thread]]></title>
         <id>111190</id>
         <link href="https://www.pokebeach.com/forums/threads/the-look-what-i-pulled-pull-rates-thread.111190/"/>
         <updated>2026-12-28T00:43:44.000Z</updated>
         <author>
             <name>MrSquarepants</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Rune Factory Dev Says Fans Will Have To Wait "Just A Little Longer" For Rune Factory 6]]></title>
-        <id>https://www.nintendolife.com/#article-211036</id>
-        <link href="https://www.nintendolife.com/news/2026/12/rune-factory-dev-says-fans-will-have-to-wait-just-a-little-longer-for-rune-factory-6"/>
-        <updated>2026-12-28T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA["Please look forward to it".
-The fantasy RPG and farming sim series Rune Factory has continued to grow over the years, and following release of the spin-off ‘Guardians of Azuma’ on the Switch 2 and other platforms in 2025, Marvelous is now once again focused on the future.
-Rune Factory 6 was actually announced way back in 2023, and as part of Famitsu’s annual end-of-year interviews with Japanese creators, we’ve now got a small update.
-Read the full article on nintendolife.com]]></summary>
-        <author>
-            <name>Nintendo Life | Latest Updates</name>
         </author>
     </entry>
     <entry>
@@ -1699,26 +1778,6 @@ From: TF, for the latest news on copyright battles, piracy and more.]]></summary
         <link href="https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks"/>
         <updated>2026-12-27T11:37:41.000Z</updated>
         <summary type="html"><![CDATA[While the Linux 7.5 merge window is only half-way through, curiosity got the best of me over the holidays to begin some early Linux 7.5 kernel benchmarking for seeing how the performance is looking relative to the current Linux 7.4 stable series...]]></summary>
-        <author>
-            <name>Michael Larabel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dav1d 1.6 Released With Much Greater Scalability For Today's High Core Count CPUs]]></title>
-        <id>https://www.phoronix.com/news/dav1d-1.6-Released</id>
-        <link href="https://www.phoronix.com/news/dav1d-1.6-Released"/>
-        <updated>2026-12-27T11:18:30.000Z</updated>
-        <summary type="html"><![CDATA[As a lovely holiday treat, VideoLAN lead developer Jean-Baptiste Kempf announced the release of the Dav1d 1.6 CPU-based AV1 video decoder. The dav1d 1.6 update is delivering significantly higher performance with today's high core count processors...]]></summary>
-        <author>
-            <name>Michael Larabel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Linux 7.5 Perf Tools Adds AMD Zen 6 Metrics, Gets Ready For Diamond Rapids & Nova Lake]]></title>
-        <id>https://www.phoronix.com/news/Linux-7.5-Perf-Tools</id>
-        <link href="https://www.phoronix.com/news/Linux-7.5-Perf-Tools"/>
-        <updated>2026-12-27T11:11:27.000Z</updated>
-        <summary type="html"><![CDATA[All of the tooling updates for Linux's perf subsystem were merged this week for Linux 7.5 from new CPU reporting capabilities to lowering the per-symbol memory overhead...]]></summary>
         <author>
             <name>Michael Larabel</name>
         </author>
@@ -2187,36 +2246,6 @@ Read more]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Kritická zraniteľnosť v Grafane umožňuje vzdialené spustenie kódu]]></title>
-        <id>www.root.cz-actuality-54931</id>
-        <link href="https://www.root.cz/zpravicky/kriticka-zranitelnost-v-grafane-umoznuje-vzdialene-spustenie-kodu/?utm_source=rss&amp;utm_medium=text&amp;utm_campaign=rss"/>
-        <updated>2026-12-23T11:00:32.000Z</updated>
-        <summary type="html"><![CDATA[Grafana Labs upozornila na kritickú zraniteľnosť CVE-2026-142621 s hodnotením CVSS 9,2. Chyba sa nachádza vo funkcii SQL Expressions a za určitých okolností umožňuje vzdialené spustenie ľubovoľného kódu na serveri.]]></summary>
-        <author>
-            <name>redakce@root.cz (Root.cz: Alex)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Geary 51 přináší tmavý režim a nové funkce, chystá se přechod na GTK 4]]></title>
-        <id>www.root.cz-actuality-54922</id>
-        <link href="https://www.root.cz/zpravicky/geary-51-prinasi-tmavy-rezim-a-nove-funkce-chysta-se-prechod-na-gtk-4/?utm_source=rss&amp;utm_medium=text&amp;utm_campaign=rss"/>
-        <updated>2026-12-23T10:43:25.000Z</updated>
-        <summary type="html"><![CDATA[E-mailový klient Geary dostal po více než dvou letech novou verzi 51.0, která přináší podporu tmavého režimu podle nastavení systému. Ta se může vztahovat i na obsah HTML zpráv, což ale závisí na zapnutí příslušné volby v nastavení aplikace.]]></summary>
-        <author>
-            <name>redakce@root.cz (Root.cz: Petr Krčmář)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bezpečnostní chyba ve Forgejo umožňuje navýšit oprávnění]]></title>
-        <id>www.root.cz-actuality-54925</id>
-        <link href="https://www.root.cz/zpravicky/bezpecnostni-chyba-ve-forgejo-umoznuje-navysit-opravneni/?utm_source=rss&amp;utm_medium=text&amp;utm_campaign=rss"/>
-        <updated>2026-12-23T10:33:50.000Z</updated>
-        <summary type="html"><![CDATA[V infrastruktuře pro akce git repozitářového software Forgejo je zatím blíže nespecifikovaná chyba umožňující přihlášenému uživateli získat vyšší oprávnění. Prozatím Forgejo doporučuje vypnout podporu pro akce forgejo workflows]]></summary>
-        <author>
-            <name>redakce@root.cz (Root.cz: MarSik)</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Torrent Tracker Defendants Must Explain Anonymity While Trying to Identify Alleged Impostor]]></title>
         <id>https://torrentfreak.com/?p=282736</id>
         <link href="https://torrentfreak.com/torrent-tracker-defendants-must-explain-anonymity-while-trying-to-identify-alleged-impostor/"/>
@@ -2592,15 +2621,6 @@ Read more]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Landing Rockets]]></title>
-        <id>https://xkcd.com/3340/</id>
-        <link href="https://xkcd.com/3340/"/>
-        <updated>2026-12-21T05:00:00.000Z</updated>
-        <author>
-            <name>xkcd.com</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[December 21, 2026]]></title>
         <id>https://developer.android.com/jetpack/androidx/versions/all-channel#december_21_2026</id>
         <link href="https://developer.android.com/jetpack/androidx/versions/all-channel#december_21_2026"/>
@@ -2640,15 +2660,6 @@ Media3 Version 1.9.5]]></summary>
         <summary type="html"><![CDATA[Trocha rozjímání o smyslu a konci života, trocha "Podrazu". Většina aspektů filmu (včetně hereckých výkonů) je adekvátní, ale chybí v něm cokoliv, z čeho bych si řekl "wow". Před 30 až 50 lety vznikla hromada velmi podobných filmů a na většinu z nich si dnes nevzpomeneme. (Ilča 50 %)]]></summary>
         <author>
             <name>noreply@blogger.com (Unknown)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Music Discussion Thread: What Are You Listening To?]]></title>
-        <id>119007</id>
-        <link href="https://www.pokebeach.com/forums/threads/music-discussion-thread-what-are-you-listening-to.119007/"/>
-        <updated>2026-12-20T13:08:49.000Z</updated>
-        <author>
-            <name>beebahboo</name>
         </author>
     </entry>
     <entry>
@@ -3537,17 +3548,6 @@ Read more]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Belgian Anti-Piracy Orders Demand Visitor Logs, ID Documents and Call Records]]></title>
-        <id>https://torrentfreak.com/?p=282712</id>
-        <link href="https://torrentfreak.com/belgian-anti-piracy-orders-demand-visitor-logs-id-documents-and-call-records/"/>
-        <updated>2026-12-15T08:39:34.000Z</updated>
-        <summary type="html"><![CDATA[Belgium's anti-piracy department has issued six new decisions, based on court orders, that require online services to hand over information on pirate site operators. After targeting domain registrars in August, the requests now reach a hosting company, an email provider and other services. The orders cover ID documents and visitor logs, and the targeted companies can't inform their customers for a year.
-From: TF, for the latest news on copyright battles, piracy and more.]]></summary>
-        <author>
-            <name>Ernesto Van der Sar</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA["We're not saying our games are Hollywood games": Witcher 4 devs CD Projekt say their celeb casting tends to be about doing "larger-than-life" characters justice]]></title>
         <id>https://www.rockpapershotgun.com/were-not-saying-our-games-are-hollywood-games-witcher-4-devs-cd-projekt-say-their-celeb-casting-tends-to-be-about-doing-larger-than-life-characters-justice</id>
         <link href="https://www.rockpapershotgun.com/were-not-saying-our-games-are-hollywood-games-witcher-4-devs-cd-projekt-say-their-celeb-casting-tends-to-be-about-doing-larger-than-life-characters-justice"/>
@@ -3929,16 +3929,6 @@ Webkit Version 1.19.0-alpha03
 Xr Glimmer Version 1.0.0-alpha23]]></summary>
         <author>
             <name>AndroidX - Release Notes</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Audio recenze: Electric Kiss [La Vénus électrique] - 60 %]]></title>
-        <id>tag:blogger.com,1999:blog-2270872860161924291.post-2126427916873064565</id>
-        <link href="https://www.fffilm.cz/2026/12/audio-recenze-electric-kiss-la-venus.html"/>
-        <updated>2026-12-01T16:06:12.000Z</updated>
-        <summary type="html"><![CDATA[Rutinní historický romantický příběh s charismatickými hrdiny, který místy trochu divně osciluje mezi dramatem a komedií a působil na mě jako ne úplně vydařená adaptace literární předlohy (což není pravda, žádná literární předloha neexistuje). (Ilča 60 %)]]></summary>
-        <author>
-            <name>noreply@blogger.com (Unknown)</name>
         </author>
     </entry>
 </feed>
