@@ -1,10 +1,166 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-31T17:39:37.976Z</id>
+    <id>urn:2026-12-31T23:02:14.599Z</id>
     <title>Pitlovo RSS</title>
-    <updated>2026-12-31T17:39:37.976Z</updated>
+    <updated>2026-12-31T23:02:14.599Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Rok 2026 optikou open-source světa]]></title>
+        <id>www.root.cz-text-20524</id>
+        <link href="https://www.root.cz/clanky/rok-2026-optikou-open-source-sveta/?utm_source=rss&amp;utm_medium=text&amp;utm_campaign=rss"/>
+        <updated>2026-12-31T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Máme za sebou dalších 365 dnů, během kterých se děly velké věci. Než se ale vrhneme do hlubin AI revoluce, která letos vypukla naplno, podívejme se, co přinesl rok 2026 běžnému uživateli Linuxu.]]></summary>
+        <author>
+            <name>redakce@root.cz (Root.cz: David Ježek)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[“CoroCoro Ichiban!” Magazine to End Publication After 22 Years]]></title>
+        <id>157229</id>
+        <link href="https://www.pokebeach.com/forums/threads/%E2%80%9Ccorocoro-ichiban-%E2%80%9D-magazine-to-end-publication-after-22-years.157229/"/>
+        <updated>2026-12-31T22:30:36.000Z</updated>
+        <author>
+            <name>Water Pokémon Master</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Made a daily “guess the card” game for collectors. How well do you know your sets?]]></title>
+        <id>157118</id>
+        <link href="https://www.pokebeach.com/forums/threads/made-a-daily-%E2%80%9Cguess-the-card%E2%80%9D-game-for-collectors-how-well-do-you-know-your-sets.157118/"/>
+        <updated>2026-12-31T22:09:39.000Z</updated>
+        <author>
+            <name>mistandmythllc</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[As a protest to no skull reaction let's all type just the skull emoji]]></title>
+        <id>157230</id>
+        <link href="https://www.pokebeach.com/forums/threads/as-a-protest-to-no-skull-reaction-lets-all-type-just-the-skull-emoji.157230/"/>
+        <updated>2026-12-31T22:06:16.000Z</updated>
+        <author>
+            <name>TheGoomster</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Help Making Heat Rotom ex/ Ceruledge Deck]]></title>
+        <id>157216</id>
+        <link href="https://www.pokebeach.com/forums/threads/help-making-heat-rotom-ex-ceruledge-deck.157216/"/>
+        <updated>2026-12-31T20:52:54.000Z</updated>
+        <author>
+            <name>Mr. phantom dive</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Post Rotation Tournament?]]></title>
+        <id>157221</id>
+        <link href="https://www.pokebeach.com/forums/threads/post-rotation-tournament.157221/"/>
+        <updated>2026-12-31T19:32:07.000Z</updated>
+        <author>
+            <name>The-Snorlax-Guy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[USN-9944-1: Linux kernel (Raspberry Pi) vulnerabilities]]></title>
+        <id>https://ubuntu.com/security/notices/USN-9944-1</id>
+        <link href="https://ubuntu.com/security/notices/USN-9944-1"/>
+        <updated>2026-12-31T19:22:25.000Z</updated>
+        <summary type="html"><![CDATA[Duoming Zhou discovered that the Chelsio T4/T5/T6 Ethernet driver in the
+Linux kernel did not properly handle device removal, leading to a use-
+after-free vulnerability. A privileged local attacker could use this to
+cause a denial of service (system crash). (CVE-2023-4133)
+
+It was discovered that the ACPI subsystem in the Linux kernel did not
+properly manage locking when taking physical device nodes offline or online
+during hot-removal. A privileged local attacker could possibly use this to
+cause a denial of service. (CVE-2026-161621)
+
+It was discovered that the IBM s390 DASD driver in the Linux kernel did not
+properly sanitize userspace input during format checks, leading to an out-
+of-bounds read vulnerability. A privileged local attacker could use this to
+expose sensitive information (k…]]></summary>
+        <author>
+            <name>Ubuntu security notices</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[USN-9940-2: Linux kernel (Raspberry Pi) vulnerabilities]]></title>
+        <id>https://ubuntu.com/security/notices/USN-9940-2</id>
+        <link href="https://ubuntu.com/security/notices/USN-9940-2"/>
+        <updated>2026-12-31T19:22:03.000Z</updated>
+        <summary type="html"><![CDATA[Several security issues were discovered in the Linux kernel.
+An attacker could possibly use these to compromise the system.
+This update corrects flaws in the following subsystems:
+  - ARM64 architecture;
+  - Ublk userspace block driver;
+  - File systems infrastructure;
+  - Overlay file system;
+  - RxRPC session sockets;
+  - User-space API (UAPI);
+  - ARM32 architecture;
+  - M68K architecture;
+  - MIPS architecture;
+  - PowerPC architecture;
+  - RISC-V architecture;
+  - S390 architecture;
+  - x86 architecture;
+  - Block layer subsystem;
+  - Cryptographic API;
+  - Compute Acceleration Framework;
+  - Speakup Console Speech Driver;
+  - ACPI drivers;
+  - Serial ATA and Parallel ATA drivers;
+  - Drivers core;
+  - ATA over ethernet (AOE) driver;
+  - Floppy driver;
+  - Block device driver;
+  - Vir…]]></summary>
+        <author>
+            <name>Ubuntu security notices</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings]]></title>
+        <id>https://kotaku.com/?p=2001015289</id>
+        <link href="https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289"/>
+        <updated>2026-12-31T19:00:14.000Z</updated>
+        <summary type="html"><![CDATA[The pirated version of the Steam indie game Antopolis: The Ant Colony Simulator sounds like something straight out of a creepypasta]]></summary>
+        <author>
+            <name>Lewis Parker</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Let's get a thread going for a list of every potentially useful tcg card.]]></title>
+        <id>155949</id>
+        <link href="https://www.pokebeach.com/forums/threads/lets-get-a-thread-going-for-a-list-of-every-potentially-useful-tcg-card.155949/"/>
+        <updated>2026-12-31T18:45:40.000Z</updated>
+        <author>
+            <name>Flailing Karp</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Music Of Mother Will Celebrate Mother 3's 20th Anniversary With Concert Livestream]]></title>
+        <id>https://www.nintendolife.com/#article-211112</id>
+        <link href="https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream"/>
+        <updated>2026-12-31T18:30:00.000Z</updated>
+        <summary type="html"><![CDATA["Everyone's waiting for you".
+It's 2027 in Japan, and companies, developers, and people across the world are beginning to ring in the New Year with celebrations and announcements.
+But here's one that surprised us, in a good way — Hobonichi Mother, the official social media account for the Mother Project, has announced a livestream concert to celebrate the 20th anniversary of Mother 3 (thanks to The World of MOTHER for sharing!).
+Read the full article on nintendolife.com]]></summary>
+        <author>
+            <name>Nintendo Life | Latest Updates</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GTA 6‘s Podcasts Are A Nightmare, And I Need More Of Them]]></title>
+        <id>https://kotaku.com/?p=2001014879</id>
+        <link href="https://kotaku.com/gta-6s-podcasts-are-a-nightmare-and-i-need-more-of-them-2001014879"/>
+        <updated>2026-12-31T18:00:11.000Z</updated>
+        <summary type="html"><![CDATA[Rockstar has outdone itself]]></summary>
+        <author>
+            <name>Moises Taveras</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Trying to guess the Mega x Mega Parade Secret Rares]]></title>
         <id>157224</id>
@@ -87,15 +243,6 @@ Read more]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Post Rotation Tournament?]]></title>
-        <id>157221</id>
-        <link href="https://www.pokebeach.com/forums/threads/post-rotation-tournament.157221/"/>
-        <updated>2026-12-31T16:27:17.000Z</updated>
-        <author>
-            <name>The-Snorlax-Guy</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[The Best Video Game Moments Of 2026]]></title>
         <id>https://kotaku.com/?p=2001014918</id>
         <link href="https://kotaku.com/the-best-video-game-moments-of-2026-2001014918"/>
@@ -158,15 +305,6 @@ Read more]]></summary>
         <summary type="html"><![CDATA[The PlayStation 5 maker is demanding a prompt refund while an appeal is underway]]></summary>
         <author>
             <name>Ethan Gach</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Let's get a thread going for a list of every potentially useful tcg card.]]></title>
-        <id>155949</id>
-        <link href="https://www.pokebeach.com/forums/threads/lets-get-a-thread-going-for-a-list-of-every-potentially-useful-tcg-card.155949/"/>
-        <updated>2026-12-31T15:13:57.000Z</updated>
-        <author>
-            <name>Flailing Karp</name>
         </author>
     </entry>
     <entry>
@@ -1141,15 +1279,6 @@ From: TF, for the latest news on copyright battles, piracy and more.]]></summary
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Made a daily “guess the card” game for collectors. How well do you know your sets?]]></title>
-        <id>157118</id>
-        <link href="https://www.pokebeach.com/forums/threads/made-a-daily-%E2%80%9Cguess-the-card%E2%80%9D-game-for-collectors-how-well-do-you-know-your-sets.157118/"/>
-        <updated>2026-12-30T07:16:32.000Z</updated>
-        <author>
-            <name>mistandmythllc</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released]]></title>
         <id>https://www.nintendolife.com/#article-210525</id>
         <link href="https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released"/>
@@ -1243,16 +1372,6 @@ Read the full article on nintendolife.com]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The 15 Best Gaming Surprises In 2026]]></title>
-        <id>https://kotaku.com/?p=2001013086</id>
-        <link href="https://kotaku.com/the-15-best-gaming-surprises-in-2026-2001013086"/>
-        <updated>2026-12-29T23:00:42.000Z</updated>
-        <summary type="html"><![CDATA[The Game Awards were good, GTA 6 was worth the wait, Blizzard devs signed a union contract with Xbox and more good news from the last 12 months]]></summary>
-        <author>
-            <name>Zack Zwiezen</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Softwarová sklizeň (30. 12. 2026): multiplatformní klient pro SSH]]></title>
         <id>www.root.cz-text-20521</id>
         <link href="https://www.root.cz/clanky/softwarova-sklizen-30-12-2026-multiplatformni-klient-pro-ssh/?utm_source=rss&amp;utm_medium=text&amp;utm_campaign=rss"/>
@@ -1263,16 +1382,6 @@ Read the full article on nintendolife.com]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Meta AI Boss Says People Are ‘Retards,’ Worries Tech Giants Will Hollow Out Entirety Of Human Society ‘Like Slurping A Bone Marrow’]]></title>
-        <id>https://kotaku.com/?p=2001014570</id>
-        <link href="https://kotaku.com/meta-ai-boss-says-people-are-retards-worries-tech-giants-will-hollow-out-entirety-of-human-society-like-slurping-a-bone-marrow-2001014570"/>
-        <updated>2026-12-29T22:30:26.000Z</updated>
-        <summary type="html"><![CDATA[Alexandr Wang says his comments were taken out of context]]></summary>
-        <author>
-            <name>Ethan Gach</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Další dekodér AV2 vzniká v Rustu, s využitím Vulkan Compute Shaders]]></title>
         <id>www.root.cz-actuality-54973</id>
         <link href="https://www.root.cz/zpravicky/dalsi-dekoder-av2-vznika-v-rustu-s-vyuzitim-vulkan-compute-shaders/?utm_source=rss&amp;utm_medium=text&amp;utm_campaign=rss"/>
@@ -1280,20 +1389,6 @@ Read the full article on nintendolife.com]]></summary>
         <summary type="html"><![CDATA[Tak jako se do FFmpeg dostal dekodér APV idea či Apple ProRes RAW s pomocí akcelerace přes API Vulkan, podobně je připravován i dekodér nastupujícího video formátu AV2. Vedle standardního kódu, mimochodem psaného v Rustu, jde o využití Vulkan compute shaders.]]></summary>
         <author>
             <name>redakce@root.cz (Root.cz: David Ježek)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[USN-9935-1: UKUI Control Center vulnerability]]></title>
-        <id>https://ubuntu.com/security/notices/USN-9935-1</id>
-        <link href="https://ubuntu.com/security/notices/USN-9935-1"/>
-        <updated>2026-12-29T17:27:40.000Z</updated>
-        <summary type="html"><![CDATA[It was discovered that UKUI Control Center did not properly validate the
-proxy host and port parameters of its setaptproxy D-Bus method. A local
-attacker could use this issue to inject arbitrary configuration into the
-apt.conf.d path and the profile.d path and execute arbitrary code as the
-administrator. (LP: #2160491)]]></summary>
-        <author>
-            <name>Ubuntu security notices</name>
         </author>
     </entry>
     <entry>
@@ -1316,26 +1411,6 @@ Read more]]></summary>
         <summary type="html"><![CDATA[Když jsem vám v létě 2024 psal o projektu Fallout Yesterday, šlo o mimořádně ambiciózní, ale stále notně rozpracovaný pokus o vzkříšení projektu Van Buren, tedy původního Falloutu 3, který roku 2003 pohřbily finanční problémy vydavatelství Interplay.]]></summary>
         <author>
             <name>Sledge</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[USN-9934-1: cryptsetup vulnerabilities]]></title>
-        <id>https://ubuntu.com/security/notices/USN-9934-1</id>
-        <link href="https://ubuntu.com/security/notices/USN-9934-1"/>
-        <updated>2026-12-29T16:46:40.000Z</updated>
-        <summary type="html"><![CDATA[It was discovered that cryptsetup did not properly bound the length of
-volume keys in its OPAL self-encrypting drive support. An attacker could
-use this issue to cause a heap buffer overflow and execute arbitrary code
-or cause a denial of service as an administrator by persuading a user to
-open a specially crafted LUKS2 storage volume. This issue only affected
-Ubuntu 24.04 LTS, Ubuntu 26.04 LTS, and Ubuntu 26.10. (CVE-2026-154195)
-
-It was discovered that cryptsetup did not properly validate cipher
-specifications stored in on-disk LUKS metadata. An attacker could use this
-issue to craft a malicious LUKS disk image that, when opened, could read
-or overwrite arbitrary data on other storage devices. (CVE-2026-154197)]]></summary>
-        <author>
-            <name>Ubuntu security notices</name>
         </author>
     </entry>
     <entry>
@@ -1524,19 +1599,6 @@ Read more]]></summary>
 From: TF, for the latest news on copyright battles, piracy and more.]]></summary>
         <author>
             <name>Ernesto Van der Sar</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Final Fantasy Tactics: Ivalice Chronicles Team To Unveil New Content In 2027]]></title>
-        <id>https://www.nintendolife.com/#article-211054</id>
-        <link href="https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027"/>
-        <updated>2026-12-29T05:00:00.000Z</updated>
-        <summary type="html"><![CDATA["Please look forward to it!".
-We heard earlier this year how the Final Fantasy Tactics: The Ivalice Chronicles team was considering future game updates for the tactical RPG, and it seems 2027 will be the big year exciting new content is revealed.
-This information once again comes from game director Kazutoyo Maehiro, who shared the following message with Japanese outlet 4Gamer (via Nintendo Everything):
-Read the full article on nintendolife.com]]></summary>
-        <author>
-            <name>Nintendo Life | Latest Updates</name>
         </author>
     </entry>
     <entry>
@@ -2281,15 +2343,6 @@ Read more]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Help Making Heat Rotom ex/ Ceruledge Deck]]></title>
-        <id>157216</id>
-        <link href="https://www.pokebeach.com/forums/threads/help-making-heat-rotom-ex-ceruledge-deck.157216/"/>
-        <updated>2026-12-22T21:48:57.000Z</updated>
-        <author>
-            <name>Mr. phantom dive</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets]]></title>
         <id>https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets</id>
         <link href="https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets"/>
@@ -2464,15 +2517,6 @@ In Nancy Drew: Legend of the Crystal Skull, Nancy and her best friend Bes…]]><
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I made a daily guess-the-card game: name the Pokémon, set and illustrator from a zoomed-in piece of the art (looking for feedback!)]]></title>
-        <id>157197</id>
-        <link href="https://www.pokebeach.com/forums/threads/i-made-a-daily-guess-the-card-game-name-the-pok%C3%A9mon-set-and-illustrator-from-a-zoomed-in-piece-of-the-art-looking-for-feedback.157197/"/>
-        <updated>2026-12-21T18:39:12.000Z</updated>
-        <author>
-            <name>aloosh</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Lo-fi train simulator Retro Rail: Japan! looks cosy, but really it's like playing curling with a 100-tonne rock]]></title>
         <id>https://www.rockpapershotgun.com/lo-fi-train-simulator-retro-rail-japan-looks-cosy-but-really-its-like-playing-curling-with-100-tonne-rock</id>
         <link href="https://www.rockpapershotgun.com/lo-fi-train-simulator-retro-rail-japan-looks-cosy-but-really-its-like-playing-curling-with-100-tonne-rock"/>
@@ -2554,25 +2598,6 @@ Media3 Version 1.12.0-rc02
 Media3 Version 1.9.5]]></summary>
         <author>
             <name>AndroidX - Release Notes</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Postřehy z bezpečnosti: falešný pohovor otevřel cestu do produkce]]></title>
-        <id>www.root.cz-text-20497</id>
-        <link href="https://www.root.cz/clanky/postrehy-z-bezpecnosti-falesny-pohovor-otevrel-cestu-do-produkce/?utm_source=rss&amp;utm_medium=text&amp;utm_campaign=rss"/>
-        <updated>2026-12-20T23:00:10.000Z</updated>
-        <summary type="html"><![CDATA[Falešný pohovor otevřel útočníkům cestu do produkce 1Password, rozsáhlé úniky dat řeší Konami a Deloitte, NemesIIS zasáhl i ministerstvo spravedlnosti USA a Microsoft se s aktualizacemi pořádně zapotil.]]></summary>
-        <author>
-            <name>redakce@root.cz (Root.cz: CESNET CERTS)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mega Evolution TCG Stacking Tins Revealed for March!]]></title>
-        <id>157210</id>
-        <link href="https://www.pokebeach.com/forums/threads/mega-evolution-tcg-stacking-tins-revealed-for-march.157210/"/>
-        <updated>2026-12-20T20:42:44.000Z</updated>
-        <author>
-            <name>Water Pokémon Master</name>
         </author>
     </entry>
     <entry>
